@@ -3,11 +3,7 @@
     Welcome to the Test-Guru wiki!
     </br>
 </p>
-    <a href="https://drive.google.com/file/d/1Acf5Pb2Esqbbbh9mAHsb0vqco1Cnyi59/view?usp=sharing">ER-diagram (.png)</a>
-<p>
-</p>
-    </br>
-    <a href="https://drive.google.com/file/d/1ueP2FEui7FFGlu4FH00O9NBOWl9u5MT1/view?usp=sharing">ER-diagram (.drawio)</a>
+    <a href="https://viewer.diagrams.net/?tags={}&highlight=0000ff&edit=_blank&layers=1&nav=1&title=ER-diagram.drawio#R3VnbctsgEP0aP6YjdHHcx8Rx0maaaRsn0%2BSRsYhEK4MH4djK1xdFi5EgdhTlYrUvHvYACxzOLiAPgvF8fSbwIr3gMckGvhevB8HJwPdHXqh%2BS6CogPAzAImgcQUhA0zpAwHQA3RJY5I3GkrOM0kXTXDGGSMz2cCwEHzVbHbHs%2BaoC5wQB5jOcOaiv2gsU1hW5Bn8C6FJqkdGHtTMsW4MQJ7imK9qUDAZBGPBuaxK8%2FWYZCV3mpeq3%2BmW2s3EBGGyTQd%2B%2Fe1i8pX8zg6Sm%2FM%2FB%2Bf%2BdHpzAF7ucbaEBV%2BRXMKEZaFZWKVUkukCz0p7pTZ6EByncp4pC6kizmjCVHmmpkKEAty56YGIkGRdg2CuZ4TPiRSFagK1wQh4A%2BGgaFTZK7MNG7LT2haEgGHY%2BWTj2pCjCsDPC7jyHa5%2BLhVZlLM%2B8uVre298BQ5fRyxfqfX2kK3Q2zdbocPWGEuScHDdO772TFf0ZOLKr%2FN%2B6Mv3%2Bpa9hg5h%2FeGqZ1QhN3M5PJFYXRPA5EKmPOEMZxODHt9xJuE%2Bg%2Fwmi4TFR%2BXdRJmTywci%2BBW%2FwKwoa9ZU3ijY%2BxSBdav7qPJJyZinjUIbTC261qk0b%2Bt1ptujpfvlEgtp5jHHLP7OiK44pSVp0C0GC%2B3a8ZwvxYw8f4Aq7wmRzx8cJcU79fOcQDagIBmW9L55pXtKNjDGD07V2oxAreQXeJbyqpVDr%2FoVzHLknNG2o4oax9GjijcLf4Ww3UNmp7DVDlNZXD6yx9mrxb1VcEbBDf0aOW9RsI4WVIsVEzlPR0t3%2BQ5byjfqmXyRpV7UUb3IcuTbjt5bve6Z3y%2F1om7q9T5Evfrx%2FK%2Bp9%2F9Jvod7u1W8m3Q%2FJvG2la7fM%2BmGtuK6Zl7nW8iwnXTVluOi1mxRNsi3TzgKrXEORzvnZbfXsWkip5rBm8aRfi7sP46qOoikDhf37hER9kzp0dBSui3QtkoPgy2PwQ9K0lpL%2BxdX7TmmPxyjesa2HnuoZcZ%2BiT7td2B3vba9OqOe6dq3E1zUNYNbjnzb0Rtl8ENrmNDbOS073Kz2L03gyjT%2FZ1TNzZ9CweQv">ER-diagram</a>
 </p>
 <hr>
 </body>
